@@ -250,7 +250,7 @@
         <TextBlock FontSize="13" Foreground="{DynamicResource ColorBrush2}" Margin="0,3,0,7"
                    Text="由 DeepSeek 辅助制作" />
         <TextBlock TextWrapping="Wrap" FontSize="12.5" Foreground="#555555" Margin="0,0,0,10"
-                   Text="主页方案、XAML、PowerShell 助手与离线库均由 DeepSeek 辅助编写；一言正文来自 hitokoto.cn、你的服务器句库与本地离线库，版权归原作者所有。" />
+                   Text="主页方案、XAML、PowerShell 助手与离线库均由 DeepSeek 辅助编写；一言正文来自 hitokoto.cn、示例服务器句库与本地离线库，版权归原作者所有。" />
 
         <WrapPanel Margin="0,0,0,4">
             <local:MyButton Margin="0,0,10,8"
@@ -310,7 +310,7 @@
                  BorderThickness="1"
                  Foreground="#333333"
                  MaxLength="300"
-                 ToolTip="例如 https://v1.hitokoto.cn/ 或 https://你的服务器/api/hitokoto" />
+                 ToolTip="例如 https://v1.hitokoto.cn/ 或 https://exmaple.com/api/hitokoto" />
 
         <WrapPanel Margin="0,0,0,4">
             <local:MyButton Margin="0,0,10,8"
@@ -363,7 +363,7 @@
                    Text="把自己的完整句库放到 HTTP 服务器上，填 JSON 地址后下载。支持 JSON 数组，也支持 quotes / data / results / items 包装；字段支持 text 或 hitokoto、source 或 from、author 或 from_who。" />
 
         <TextBox x:Name="LibraryBox"
-                 Text="{variable:HitokotoLibraryUrl:https://example.com/hitokoto.json}"
+                 Text="{variable:HitokotoLibraryUrl:https://exmaple.com/hitokoto.json}"
                  Height="34"
                  Margin="0,2,0,8"
                  Padding="9,0"

@@ -5,13 +5,13 @@
 ## 更新链接
 
 ```text
-https://yiyan.overpass.top/Custom.xaml
+https://exmaple.com/Custom.xaml
 ```
 
 PCL 会自动请求同目录的：
 
 ```text
-https://yiyan.overpass.top/Custom.xaml.ini
+https://exmaple.com/Custom.xaml.ini
 ```
 
 `Custom.xaml.ini` 每次返回新的时间戳，因此 PCL 每次启动都会重新下载 `Custom.xaml`，服务端会在返回前把当前一言写进页面。

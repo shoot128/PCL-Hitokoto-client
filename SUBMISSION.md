@@ -39,7 +39,7 @@
 3. 填写更新链接：
 
 ```text
-https://yiyan.overpass.top/Custom.xaml
+https://exmaple.com/Custom.xaml
 ```
 
 4. 回到主页按 `F5`，PCL 会检查版本并下载主页。
@@ -59,7 +59,7 @@ https://yiyan.overpass.top/Custom.xaml
 
 ### 链接
 
-- 更新链接：<https://yiyan.overpass.top/Custom.xaml>
+- 更新链接：<https://exmaple.com/Custom.xaml>
 - 静态预览（当前可打开，但不会自动换句）：<https://cdn.jsdelivr.net/gh/shoot128/PCL-Hitokoto-client@main/single/Custom.xaml>
 - 客户端仓库：<https://github.com/shoot128/PCL-Hitokoto-client>
 - 服务端仓库：<https://github.com/shoot128/PCL-Hitokoto-server>
@@ -78,7 +78,7 @@ https://yiyan.overpass.top/Custom.xaml
 | 作者 | 晓涵（[@shoot128](https://github.com/shoot128)） |
 | 适配 | PCL 2.99 / PCL CE |
 | 形式 | `Custom.xaml` |
-| 更新链接 | `https://yiyan.overpass.top/Custom.xaml` |
+| 更新链接 | `https://exmaple.com/Custom.xaml` |
 | 静态预览 | `https://cdn.jsdelivr.net/gh/shoot128/PCL-Hitokoto-client@main/single/Custom.xaml` |
 | 是否纯 XAML | 是 |
 | 是否需要管理员 | 否 |
@@ -95,7 +95,7 @@ https://yiyan.overpass.top/Custom.xaml
 ## 给维护者的备注
 
 - PCL 会自动请求 `<更新链接>.ini` 做版本检查；这是 PCL 自带的更新机制。
-- 如果要求“现在点开就能看到”，请用上面的静态预览链接；它是已经渲染好的页面，不会自动换句，也不能搜索。动态链接需要把 `yiyan.overpass.top` 的 DNS 切到已部署的 xa1 实例。
+- 如果要求“现在点开就能看到”，请用上面的静态预览链接；它是已经渲染好的页面，不会自动换句，也不能搜索。动态链接需要先把 `exmaple.com` 解析到已部署的实例。
 - 静态预览和动态链接的差别不只是句子是否随请求变化：服务端搜索也只在动态链接下可用。
 
 ## 投稿时不要这样写

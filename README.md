@@ -9,12 +9,12 @@
 用仓库里的 `single/` 单文件联网版。PCL 的“主页更新链接”填：
 
 ```text
-https://yiyan.overpass.top/Custom.xaml
+https://exmaple.com/Custom.xaml
 ```
 
 PCL 会自动请求 `Custom.xaml.ini`，然后只下载一个 `Custom.xaml`。单文件版由服务端把当前一言写进页面，不需要 `Hitokoto.ps1`、`HitokotoRun.vbs` 或 `Hitokoto\`。
 
-> 原演示服务端 `yiyan.overpass.top` 已下线并出售；上面的动态地址需要重新部署服务端后才能使用。当前可以直接打开的是下面的静态兜底。
+> 上面使用的是占位域名 `exmaple.com`，仅用于示例；实际使用时请替换成自己的服务端域名。动态地址需要先部署服务端。当前可以直接打开的是下面的静态兜底。
 
 如果域名/证书还没切好，先用 jsDelivr 静态兜底（现在可打开，但不会自动换句）：
 
@@ -68,7 +68,7 @@ Hitokoto/hitokoto.log        运行日志
 ## 单文件版安装
 
 1. 打开 PCL → 设置 → 个性化 → 主页。
-2. 选择“联网下载”/“自定义主页地址”，填写 `https://yiyan.overpass.top/Custom.xaml`。
+2. 选择“联网下载”/“自定义主页地址”，填写 `https://exmaple.com/Custom.xaml`。
 3. 回到主页按 `F5`。PCL 会自动请求 `Custom.xaml.ini`，然后只下载 `Custom.xaml`。
 
 不需要复制 `Hitokoto.ps1`、`HitokotoRun.vbs` 或 `Hitokoto\`。
@@ -92,13 +92,13 @@ Hitokoto/hitokoto.log        运行日志
 在主页的“API 设置”卡片中填写：
 
 ```text
-自定义 API：https://yiyan.overpass.top/api/hitokoto
+自定义 API：https://exmaple.com/api/hitokoto
 ```
 
 在“句库下载”卡片中填写：
 
 ```text
-句库地址：https://yiyan.overpass.top/hitokoto.json
+句库地址：https://exmaple.com/hitokoto.json
 ```
 
 也可以使用自己的服务端。客户端会自动在 API 地址后追加 `encode=json` 和 `charset=utf-8`，服务端忽略额外查询参数即可。

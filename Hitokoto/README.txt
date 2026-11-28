@@ -97,7 +97,7 @@ Custom.xaml、HitokotoRun.vbs、Hitokoto.ps1 和 Hitokoto 文件夹
    - 打开主页的“API 设置（支持自建实例）”卡片；
    - 在输入框中填入你的实例根地址，例如：
        https://v1.hitokoto.cn/
-       https://你的服务器/api/hitokoto
+       https://exmaple.com/api/hitokoto
    - 点“保存并测试”；
    - 脚本会：
        a. 校验地址必须以 http:// 或 https:// 开头；
@@ -118,7 +118,7 @@ Custom.xaml、HitokotoRun.vbs、Hitokoto.ps1 和 Hitokoto 文件夹
 7. 从自己的服务器下载完整句库
    - 打开“句库下载（可选）”卡片；
    - 填入 JSON 句库地址，例如：
-       https://你的服务器/hitokoto/library.json
+       https://exmaple.com/hitokoto/library.json
    - 点“下载完整句库”；
    - 支持以下 JSON 结构：
        [ {...}, {...} ]                     纯数组
